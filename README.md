@@ -1,7 +1,21 @@
-# glowcare-skincare-ecommerce
-A full-stack skincare e-commerce platform built with React and Django REST Framework.
-GlowCare is a full-stack skincare e-commerce web application.
-The frontend is built using React and customized from an open-source template,
-while the backend is developed using Django REST Framework.
-The project includes complete API integration, product listing, image handling,
-and a responsive user interface.
+# GlowCare – Skincare E-Commerce Platform
+
+A full-stack skincare e-commerce website built using **React** for frontend and **Django REST Framework** for backend.  
+Products, cart and UI are connected via API.
+
+## Features
+✔ Product list from backend  
+✔ Images load correctly  
+✔ Add to cart (Redux)  
+✔ Responsive React UI  
+✔ Django REST API
+
+## Technologies
+Frontend: React, Tailwind CSS, Redux  
+Backend: Django Django REST Framework
+
+## Run Locally
+1. Clone this repo  
+2. Set up backend and frontend separately  
+3. Run Django backend: `python manage.py runserver`  
+4. Run React frontend: `npm start`
